@@ -1,0 +1,2 @@
+﻿rows,cols,na_total,dup_title_count,price_min_gbp,price_q1_gbp,price_median_gbp,price_q3_gbp,price_max_gbp,price_iqr_gbp,outlier_low_gbp,outlier_high_gbp,outliers_cnt,price_mean_gbp,rating_mean,stock_sum
+100,5,0,0,10.16,19.8975,34.775000000000006,47.9675,58.11,28.07,-22.207500000000003,90.0725,0,34.5607,2.93,1718

@@ -1,0 +1,3 @@
+best_params: {'lr__C': 1.0, 'tfidf__max_features': 8000, 'tfidf__ngram_range': (1, 2)}
+cv_best_score: 0.4506
+test_accuracy: 0.4500
