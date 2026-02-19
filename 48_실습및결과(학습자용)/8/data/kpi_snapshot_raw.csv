@@ -1,0 +1,2 @@
+﻿metric,winsorized,n_rows,missing_ratio,n,mean,median,std,q1,q3,iqr,min,max,p01,p99
+price_gbp,False,100,0.0,100,34.5607,34.775000000000006,14.638531019680265,19.8975,47.9675,28.07,10.16,58.11,12.8132,57.318000000000005

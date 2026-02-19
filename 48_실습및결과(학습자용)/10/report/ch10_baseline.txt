@@ -1,0 +1,15 @@
+accuracy: 0.6500
+f1: 0.2222
+confusion_matrix:
+[[12, 2], [5, 1]]
+
+classification_report:
+              precision    recall  f1-score   support
+
+           0     0.7059    0.8571    0.7742        14
+           1     0.3333    0.1667    0.2222         6
+
+    accuracy                         0.6500        20
+   macro avg     0.5196    0.5119    0.4982        20
+weighted avg     0.5941    0.6500    0.6086        20
+
