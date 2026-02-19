@@ -1,0 +1,9 @@
+# Python
+*.pyc
+__pycache__
+
+# Credentials
+.env
+
+# Data
+*.ttf
